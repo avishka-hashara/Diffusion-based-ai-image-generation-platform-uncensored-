@@ -14,3 +14,5 @@ frontend/dist/
 # 4. OS Junk Files
 .DS_Store
 Thumbs.db
+config.bat
+node_modules
